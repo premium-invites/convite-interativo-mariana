@@ -17,20 +17,20 @@
    =========================================================================== */
 window.CONFIG = {
   // 1. IDENTIDADE DO EVENTO
-  nome: "Nome da Cliente",
+  nome: "Mariana",
   idade: "XV",
-  dataEvento: "2027-07-03T19:30:00-03:00", // ISO com fuso do local do evento
+  dataEvento: "2027-07-24T19:00:00-03:00", // ISO com fuso do local do evento
   local: "Nome do espaço",
 
   // 2. CONTATOS E LINKS (substituir os exemplos, não reutilizar dados de clientes)
   whatsapp: {
-    numero: "", // DDI + DDD + número, APENAS DÍGITOS, ex.: 5588999999999
-    mensagem: "Olá! Gostaria de confirmar minha presença."
+    numero: "+555491358630", // DDI + DDD + número, APENAS DÍGITOS, ex.: 5588999999999
+    mensagem: "Olá! Gostaria de confirmar minha presença no aniversário da Mariana."
   },
-  mapa: "", // URL completa do Google Maps
+  mapa: "https://www.google.com/maps/place/28%C2%B028'07.2%22S+52%C2%B049'22.1%22W/@-28.4682481,-52.8224866,17.83z/data=!4m4!3m3!8m2!3d-28.468666!4d-52.822795?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D", // URL completa do Google Maps
   contatoStudio: {
-    numero: "", // WhatsApp do estúdio para o pop-up Info
-    mensagem: "Olá! Quero conhecer os convites da Premium Invites."
+    numero: "+5588988692212", // WhatsApp do estúdio para o pop-up Info
+    mensagem: "Olá! Vim pelo convite da Mariana e gostaria de conhecer os convites da Premium Invites."
   },
   album: {
     ativo: false, // true APENAS quando o álbum tiver sido contratado
@@ -60,15 +60,15 @@ window.CONFIG = {
   // INFO é SEMPRE ATIVO por padrão e não precisa estar aqui.
   funcionalidades: {
     carta: true,
-    video: false,       // requer assets/video.mp4
-    musica: false,      // requer assets/musica.m4a ou MP3 real (ver AUDIO-IPHONE.md)
+    video: true,       // requer assets/video.mp4
+    musica: true,      // requer assets/musica.m4a ou MP3 real (ver AUDIO-IPHONE.md)
     confirmar: true,
     localizacao: true,
     manual: true,
     dresscode: true,
     presentes: true,
     contagem: false,
-    pix: false
+    pix: true
   },
 
   // 5. ARQUIVOS DAS ARTES (troque-os preservando os nomes para facilitar)
@@ -82,7 +82,7 @@ window.CONFIG = {
     // IMPORTANTE iPhone: o formato do arquivo deve corresponder à extensão.
     // Padrão recomendado: AAC-LC em contêiner M4A. MP3 real também funciona.
     // NUNCA renomear um M4A para .mp3 nem o contrário sem verificar o formato.
-    musica: "assets/musica.m4a",
+    musica: "assets/musica.mp3",
     video: "assets/video.mp4",
     previewWhatsApp: "assets/preview-whatsapp.jpg" // arquivo para compartilhar como imagem
   },
@@ -121,7 +121,7 @@ window.CONFIG = {
 
   // 8. PIX (botão em tela de presentes ou na página principal)
   pix: {
-    chave: "", // somente se funcionalidade pix estiver ativa
+    chave: "04097531069", // somente se funcionalidade pix estiver ativa
     tela: "presentes", // "presentes" ou "principal"
     texto: "Copiar chave Pix"
   },
